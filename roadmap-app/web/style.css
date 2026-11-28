@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.55 "Segoe UI", system-ui, sans-serif;
+  color: #172b25;
+  background: #f3f4ee;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #17382d; color: #f3f4ee; }
+.wrap { width: min( calc(100% - 2rem), 1120px); margin-inline: auto; }
+.masthead { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+.masthead > :first-child { font-weight: 650; }
+main { padding-block: clamp(2.5rem, 6vw, 5rem); }
+h1, h2 { font-family: Georgia, serif; font-weight: 500; }
+h1 { font-size: clamp(2.7rem, 7vw, 5.5rem); line-height: .98; letter-spacing: -.055em; margin: 0; }
+h2 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 1.2rem; }
+h3 { margin: .25rem 0; line-height: 1.25; }
+.intro { color: #465a50; margin: 1.25rem 0 2rem; max-width: 42rem; }
+.workspace { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1rem; align-items: start; }
+.panel { background: #fff; border: 1px solid #d6ddd2; border-radius: 16px; padding: clamp(1rem, 3vw, 1.7rem); overflow-wrap: anywhere; }
+label, summary { font-weight: 650; }
+textarea { width: 100%; font: inherit; padding: .8rem; margin: .4rem 0 .8rem; border: 1px solid #9caea2; border-radius: 8px; resize: vertical; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+button { font: inherit; font-weight: 650; border: 1px solid #17382d; border-radius: 8px; padding: .6rem .85rem; background: #17382d; color: white; cursor: pointer; }
+button.secondary { background: white; color: #17382d; }
+button:disabled { opacity: .55; cursor: wait; }
+:focus-visible { outline: 3px solid #a95e26; outline-offset: 3px; }
+#status:empty { display: none; }
+#status[data-error="true"] { color: #922c22; }
+.empty { color: #465a50; background: #f3f4ee; padding: 1.25rem; border-radius: 8px; }
+.notice { background: #f7eedb; padding: .7rem .9rem; border-radius: 8px; }
+.initiative, details { border-top: 1px solid #d6ddd2; padding-block: .85rem; }
+.phase { color: #365b4c; font-size: .9rem; font-weight: 700; margin: 0; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: .25rem .75rem; }
+dt { font-weight: 650; }
+dd { margin: 0; }
+summary { cursor: pointer; }
+@media (max-width: 730px) { .workspace { grid-template-columns: 1fr; } }

@@ -1,0 +1,18 @@
+{
+  "summary": "A sample roadmap for a neighborhood bike shop. Improve booking visibility first, then use repair and inventory data to plan capacity and stock.",
+  "initiatives": [
+    {"title":"Launch online repair booking","phase":"Weeks 1–4","objective":"Reduce booking friction and missed calls.","owner":"Service manager","budget":"€600–€1,200 (illustrative)","kpi":"30% of appointments booked online","source_ids":["S1"]},
+    {"title":"Track repairs in one shared queue","phase":"Weeks 5–8","objective":"Give staff visibility into workload and promised pickup dates.","owner":"Workshop lead","budget":"€300–€700 (illustrative)","kpi":"90% of repairs completed by the agreed date","source_ids":["S1","S2"]},
+    {"title":"Pilot inventory alerts","phase":"Weeks 9–12","objective":"Reduce stockouts on the most frequently used parts.","owner":"Shop manager","budget":"€500–€1,000 (illustrative)","kpi":"20% fewer stockouts on pilot items","source_ids":["S2"]}
+  ],
+  "sources": [
+    {"id":"S1","title":"Sample company case","excerpt":"Repair bookings are handled by phone and workshop progress is tracked on paper."},
+    {"id":"S2","title":"Sample company case","excerpt":"Common spare parts sometimes run out before staff notice."}
+  ],
+  "stages": [
+    {"name":"Plan","model":"Demo fixture","summary":"Prioritize customer access and workshop visibility."},
+    {"name":"Retrieve","model":"Demo fixture","summary":"Use the sample case excerpts on bookings, repair tracking, and stockouts."},
+    {"name":"Analyze and draft","model":"Demo fixture","summary":"Sequence three initiatives by dependencies and assign owners, estimates, and KPIs."},
+    {"name":"Review","model":"Demo fixture","summary":"Flag the budget ranges and KPI targets as illustrative."}
+  ]
+}

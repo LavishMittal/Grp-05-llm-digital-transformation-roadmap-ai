@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Transformation Roadmap</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap masthead">
+      <span>Decision support</span>
+      <span id="mode" role="status"></span>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Digital transformation<br>roadmap</h1>
+    <p class="intro">Turn a company case into prioritized initiatives, with owners, budgets, and success measures.</p>
+    <div class="workspace">
+      <form id="case-form" class="panel">
+        <h2>Company case</h2>
+        <label for="case">Business context</label>
+        <textarea id="case" required maxlength="20000" rows="9" placeholder="Describe the company, its goals, current processes, and constraints."></textarea>
+        <div class="actions">
+          <button type="button" id="sample" class="secondary">Load sample</button>
+          <button type="submit" id="run">Generate roadmap</button>
+        </div>
+        <p id="status" role="status"></p>
+      </form>
+      <section id="result" class="panel" aria-labelledby="result-title" aria-busy="false">
+        <h2 id="result-title">Roadmap</h2>
+        <p class="empty">Your initiatives, evidence, and agent results will appear here.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
