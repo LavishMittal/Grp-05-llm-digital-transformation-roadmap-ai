@@ -3,36 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Digital Transformation Roadmap</title>
+  <meta name="theme-color" content="#101b2d">
+  <title>Roadmap Studio</title>
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
 </head>
 <body>
-  <header>
-    <div class="wrap masthead">
-      <span>Decision support</span>
-      <span id="mode" role="status"></span>
-    </div>
-  </header>
-  <main class="wrap">
-    <h1>Digital transformation<br>roadmap</h1>
-    <p class="intro">Turn a company case into prioritized initiatives, with owners, budgets, and success measures.</p>
+  <header class="topbar"><div class="shell topbar-inner">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">↗</span> Roadmap Studio</a>
+    <nav aria-label="Dashboard navigation">
+      <a href="#case-form">Company case</a>
+      <a href="#result">Roadmap</a>
+      <a href="#analysis">Analysis</a>
+      <a href="#team">Team</a>
+    </nav>
+    <span id="mode" class="mode" role="status">Checking API…</span>
+  </div></header>
+  <main class="shell">
+    <section class="hero">
+      <h1>Digital transformation <em>roadmap</em></h1>
+      <p>Plan initiatives, track success measures, and inspect the evidence behind each recommendation.</p>
+    </section>
     <div class="workspace">
-      <form id="case-form" class="panel">
+      <form id="case-form" class="panel input-panel">
         <h2>Company case</h2>
         <label for="case">Business context</label>
-        <textarea id="case" required maxlength="20000" rows="9" placeholder="Describe the company, its goals, current processes, and constraints."></textarea>
+        <textarea id="case" required maxlength="20000" rows="4" placeholder="Describe the company, its goals, current processes, and constraints."></textarea>
         <div class="actions">
           <button type="button" id="sample" class="secondary">Load sample</button>
-          <button type="submit" id="run">Generate roadmap</button>
+          <button type="submit" id="run">Generate roadmap <span aria-hidden="true">↗</span></button>
         </div>
         <p id="status" role="status"></p>
       </form>
-      <section id="result" class="panel" aria-labelledby="result-title" aria-busy="false">
+      <section id="result" class="panel output-panel" aria-labelledby="result-title" aria-busy="false">
         <h2 id="result-title">Roadmap</h2>
-        <p class="empty">Your initiatives, evidence, and agent results will appear here.</p>
+        <div class="empty"><span aria-hidden="true">⇢</span><p>Enter a company case or load the bike shop sample to get started.</p></div>
+      </section>
+      <section id="analysis" class="panel" aria-labelledby="analysis-title">
+        <h2 id="analysis-title">Analysis</h2>
+        <div id="analysis-content"><p class="overview">Generate a roadmap to inspect evidence and agent activity.</p></div>
       </section>
     </div>
   </main>
+  <footer id="team">
+    <div class="shell footer-inner">
+      <div>
+        <h2>Project team</h2>
+        <p class="team-mark"><span aria-hidden="true"><i></i><i></i><i></i></span> Group 05</p>
+      </div>
+      <ul class="team-list">
+        <li><strong>Clémence Tran</strong><span>Document retrieval and data</span></li>
+        <li><strong>Ashwini</strong><span>Agents and model routing</span></li>
+        <li><strong>Lavish Mittal</strong><span>Dashboard, API, and documentation</span></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>
