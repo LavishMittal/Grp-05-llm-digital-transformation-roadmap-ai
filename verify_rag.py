@@ -63,7 +63,7 @@ print("\n== 3. Index (persistent, tagged) ==")
 try:
     import chromadb
     from retrieval.retriever import (retrieve, retrieve_with_meta, CHROMA_PATH, COLLECTION_NAME,
-                                     MIN_SCORE, MAX_CHARS)
+                                     MAX_CHARS)
     col = chromadb.PersistentClient(path=CHROMA_PATH).get_collection(COLLECTION_NAME)
     n = col.count()
     check("index exists on disk and loads", n > 0, f"{n} chunks")

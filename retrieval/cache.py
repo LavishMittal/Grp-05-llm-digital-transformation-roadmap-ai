@@ -3,7 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 
-CACHE_DIR = Path("cache/retrieval")
+CACHE_DIR = Path(__file__).resolve().parents[1] / "cache" / "retrieval"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 STATS = {"hits": 0, "misses": 0}
 

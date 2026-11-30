@@ -2,11 +2,13 @@
 from functools import lru_cache
 
 import chromadb
+from pathlib import Path
 from sentence_transformers import SentenceTransformer
 
 from retrieval.cache import make_key, cache_get, cache_set
 
-CHROMA_PATH = "chroma_db"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+CHROMA_PATH = str(PROJECT_ROOT / "chroma_db")
 COLLECTION_NAME = "dt_corpus"
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"   # must be the same at indexing and query time
 
